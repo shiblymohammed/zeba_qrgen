@@ -1,0 +1,116 @@
+.qr-display {
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.qr-display-header {
+  margin-bottom: var(--spacing-xl);
+}
+
+.qr-display-header h2 {
+  margin: 0 0 var(--spacing-sm) 0;
+  font-size: var(--font-size-2xl);
+  color: var(--color-text-primary);
+  font-weight: 700;
+}
+
+.creation-date {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.qr-code-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-xl);
+  background: var(--color-surface-elevated);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.qr-code-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm);
+}
+
+.qr-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-md);
+  background: var(--color-surface-elevated);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.info-item label {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.unique-url {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  word-break: break-all;
+  transition: all var(--transition-base);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+}
+
+.unique-url:hover {
+  background: rgba(0, 188, 212, 0.1);
+  text-decoration: underline;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .qr-display {
+    padding: var(--spacing-xl);
+  }
+
+  .qr-display-header h2 {
+    font-size: var(--font-size-xl);
+  }
+
+  .qr-code-container {
+    padding: var(--spacing-lg);
+  }
+
+  .unique-url {
+    font-size: var(--font-size-xs);
+  }
+}
+
+@media (max-width: 480px) {
+  .qr-display {
+    padding: var(--spacing-lg);
+  }
+
+  .qr-display-header h2 {
+    font-size: var(--font-size-lg);
+  }
+
+  .qr-code-container {
+    padding: var(--spacing-md);
+  }
+}
